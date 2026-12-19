@@ -1,0 +1,19 @@
+MongoDB executed results (transcribed from connector output; not screenshots)
+quarter,late,customers,repeatCustomers
+2017Q1,False,4662,102
+2017Q1,True,186,1
+2017Q2,False,8396,196
+2017Q2,True,347,7
+2017Q3,False,11422,263
+2017Q3,True,391,9
+2017Q4,False,15263,292
+2017Q4,True,1462,16
+2018Q1,False,17325,349
+2018Q1,True,2579,58
+2018Q2,False,12360,196
+2018Q2,True,728,9
+Category priority: category,gmvCents,items,sellers,topSellerPct,HHI
+office_furniture,26685343,1662,30,64.30714418772882,4388.106831065214
+stationery,22378869,2466,172,35.25414979639945,1376.8617049924424
+computers,21868414,199,9,74.684318670755,5771.926403673956
+Category grouped and source totals: 108323 items; 1300512581 cents

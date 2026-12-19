@@ -1,0 +1,9 @@
+const a = db.getSiblingDB('olist_assignment_2');
+const norm = f => ({$toLower:{$convert:{input:'$'+f,to:'string',format:'hex',onError:'',onNull:''}}});
+for (const [c,fs] of Object.entries({customers:['customer_id','customer_unique_id'],orders:['order_id','customer_id'],order_items:['order_id','product_id','seller_id'],products:['product_id'],sellers:['seller_id']})) {
+ a[c].aggregate([{$set:Object.fromEntries(fs.map(f=>[f,norm(f)]))},{$out:c+'_clean'}]).toArray();
+ a[c+'_clean'].createIndex({[fs[0]]:1});
+}
+const join=(from,localField,foreignField,as)=>({$lookup:{from,localField,foreignField,as}});
+a.orders_clean.aggregate([{$match:{order_status:'delivered'}},{$set:{purchase:{$convert:{input:'$order_purchase_timestamp',to:'date',onError:null,onNull:null}},delivered:{$substrBytes:[{$ifNull:['$order_delivered_customer_date','']},0,10]},promised:{$substrBytes:[{$ifNull:['$order_estimated_delivery_date','']},0,10]}}},{$match:{purchase:{$ne:null,$lt:ISODate('2018-09-01')}}},join('customers_clean','customer_id','customer_id','c'),{$unwind:'$c'},{$project:{_id:0,order_id:1,purchase:1,delivered:1,promised:1,customer_unique_id:'$c.customer_unique_id',customer_state:'$c.customer_state'}},{$out:'delivered_orders'}]).toArray();
+a.order_items_clean.aggregate([{$match:{price:{$gt:0}}},join('orders_clean','order_id','order_id','o'),{$unwind:'$o'},{$match:{'o.order_status':'delivered','o.order_purchase_timestamp':{$gte:'2017-01-01',$lt:'2018-09-01'}}},join('products_clean','product_id','product_id','p'),{$unwind:'$p'},join('category_translation','p.product_category_name','product_category_name','t'),{$unwind:'$t'},join('sellers_clean','seller_id','seller_id','s'),{$unwind:'$s'},{$project:{_id:0,order_id:1,order_item_id:1,product_id:1,seller_id:1,product_category_name_english:'$t.product_category_name_english',cents:{$toLong:{$round:[{$multiply:['$price',100]},0]}}}},{$out:'delivered_items'}]).toArray();
