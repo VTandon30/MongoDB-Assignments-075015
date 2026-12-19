@@ -21,7 +21,9 @@ const categories=[
  {$set:{gmvBRL:{$divide:['$gmvCents',100]},topSellerPct:{$multiply:[100,{$divide:['$topSeller','$gmvCents']}]},hhi:{$multiply:[10000,{$divide:['$sumSquares',{$pow:[{$toDouble:'$gmvCents'},2]}]}]}}},
  {$sort:{gmvCents:-1}}
 ];
-print('RETENTION:'); printjson(d.delivered_orders.aggregate(retention,{allowDiskUse:true}).toArray());
+d.delivered_orders.createIndex({customer_unique_id:1,purchase:1,order_id:1});
+retention.splice(2,1);
+retention.unshift({$sort:{customer_unique_id:1,purchase:1,order_id:1}});print('RETENTION:'); printjson(d.delivered_orders.aggregate(retention,{allowDiskUse:true}).toArray());
 print('RETENTION RECONCILIATION:'); printjson(d.delivered_orders.aggregate([...retention,{$group:{_id:null,customers:{$sum:'$customers'},repeatCustomers:{$sum:'$repeatCustomers'}}}]).toArray());
 print('CATEGORY RISK:'); printjson(d.delivered_items.aggregate([...categories,{$match:{items:{$gte:100}}}],{allowDiskUse:true}).toArray());
 print('CATEGORY RECONCILIATION:'); printjson(d.delivered_items.aggregate([...categories,{$group:{_id:null,items:{$sum:'$items'},gmvCents:{$sum:'$gmvCents'}}}]).toArray());
