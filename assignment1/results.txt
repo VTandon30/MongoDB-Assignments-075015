@@ -1,0 +1,8 @@
+Observed Compass outputs (transcribed; generated ObjectIds omitted)
+Collection counts: buses 20; routes 15; bookings_raw 501; bookings 500.
+Confirmed bookings: 400 (80%); derived cancelled: 100 (20%).
+Top five confirmed fares (descending fare, ascending string ID): K105, K120, K135, K15, K150; each INR 620.
+Embedded passenger age >=60: 99 bookings (all statuses).
+Referenced booking K1: B1, capacity 40, Non-AC, Active; R1, Rewa to Satna, synthetic distance 60 km.
+Broken references: [] (user confirmed).
+Interpretation: filters isolate confirmed bookings; projection returns only selected fields; sorting ranks fares; embedded query identifies older passenger bookings; lookup retrieves shared bus and route information. Synthetic counts are not business forecasts.

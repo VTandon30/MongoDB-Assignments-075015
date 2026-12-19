@@ -1,0 +1,92 @@
+[
+  {
+    "route_id": "R1",
+    "origin": "Rewa",
+    "destination": "Satna",
+    "distance_km": 60
+  },
+  {
+    "route_id": "R2",
+    "origin": "Rewa",
+    "destination": "Jabalpur",
+    "distance_km": 75
+  },
+  {
+    "route_id": "R3",
+    "origin": "Rewa",
+    "destination": "Prayagraj",
+    "distance_km": 90
+  },
+  {
+    "route_id": "R4",
+    "origin": "Satna",
+    "destination": "Jabalpur",
+    "distance_km": 105
+  },
+  {
+    "route_id": "R5",
+    "origin": "Satna",
+    "destination": "Prayagraj",
+    "distance_km": 120
+  },
+  {
+    "route_id": "R6",
+    "origin": "Satna",
+    "destination": "Bhopal",
+    "distance_km": 135
+  },
+  {
+    "route_id": "R7",
+    "origin": "Jabalpur",
+    "destination": "Prayagraj",
+    "distance_km": 150
+  },
+  {
+    "route_id": "R8",
+    "origin": "Jabalpur",
+    "destination": "Bhopal",
+    "distance_km": 165
+  },
+  {
+    "route_id": "R9",
+    "origin": "Jabalpur",
+    "destination": "Katni",
+    "distance_km": 180
+  },
+  {
+    "route_id": "R10",
+    "origin": "Prayagraj",
+    "destination": "Bhopal",
+    "distance_km": 195
+  },
+  {
+    "route_id": "R11",
+    "origin": "Prayagraj",
+    "destination": "Katni",
+    "distance_km": 210
+  },
+  {
+    "route_id": "R12",
+    "origin": "Prayagraj",
+    "destination": "Rewa",
+    "distance_km": 225
+  },
+  {
+    "route_id": "R13",
+    "origin": "Bhopal",
+    "destination": "Katni",
+    "distance_km": 240
+  },
+  {
+    "route_id": "R14",
+    "origin": "Bhopal",
+    "destination": "Rewa",
+    "distance_km": 255
+  },
+  {
+    "route_id": "R15",
+    "origin": "Bhopal",
+    "destination": "Satna",
+    "distance_km": 270
+  }
+]

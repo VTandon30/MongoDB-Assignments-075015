@@ -1,0 +1,122 @@
+[
+  {
+    "bus_id": "B1",
+    "capacity": 40,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B2",
+    "capacity": 45,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B3",
+    "capacity": 50,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B4",
+    "capacity": 40,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B5",
+    "capacity": 45,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B6",
+    "capacity": 50,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B7",
+    "capacity": 40,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B8",
+    "capacity": 45,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B9",
+    "capacity": 50,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B10",
+    "capacity": 40,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B11",
+    "capacity": 45,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B12",
+    "capacity": 50,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B13",
+    "capacity": 40,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B14",
+    "capacity": 45,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B15",
+    "capacity": 50,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B16",
+    "capacity": 40,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B17",
+    "capacity": 45,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B18",
+    "capacity": 50,
+    "type": "AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B19",
+    "capacity": 40,
+    "type": "Non-AC",
+    "status": "Active"
+  },
+  {
+    "bus_id": "B20",
+    "capacity": 45,
+    "type": "AC",
+    "status": "Active"
+  }
+]
