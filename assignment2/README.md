@@ -116,3 +116,13 @@ Live category reconciliation: sum of grouped item counts = 108,323; direct sourc
 Original source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce (CC BY-NC-SA 4.0).
 Import raw CSVs into the named collections in `olist_assignment_2` (strip `olist_` and `_dataset` from names; translation collection is `category_translation`). Run `prepare.js` then `queries.js` in mongosh. Independently run `python verify.py raw` (pandas and numpy required).
 The original source and derived data are provided for non-commercial academic use. Screenshots must be captured from Compass; none are fabricated. The separate instructor checklist has not been supplied.
+## Dataset Extraction Instructions
+
+The original and cleaned datasets have been compressed to accommodate GitHub's file upload limitations.
+
+1. Download or clone this repository.
+2. Extract `raw.zip` and `clean.zip` inside the `assignment2` directory.
+3. Ensure that the extracted folders are named `raw` and `clean` respectively.
+4. Follow the execution instructions provided above to reproduce the analysis.
+
+ZIP compression is lossless. No records have been removed or modified during compression.
